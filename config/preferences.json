@@ -1,0 +1,6 @@
+{
+  "staleProjectDays": 14,
+  "duplicateThreshold": 0.3,
+  "defaultAreas": ["Trabalho", "Pessoal", "Estudos", "Saude", "Financas"],
+  "todayListLimit": 15
+}

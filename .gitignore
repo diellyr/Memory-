@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Dados pessoais e logs sao gerados localmente e nunca devem ir para o git
+data/*.json
+logs/*.jsonl
+!data/.gitkeep
+!logs/.gitkeep
